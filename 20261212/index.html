@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae - Professional Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- แถบนำทางด้านบน -->
+  <header class="top-bar">
+    <nav class="nav-tabs" aria-label="เลือกส่วนข้อมูลเรซูเม่">
+      <button class="tab-btn active" data-target="all">My Curriculum Vitae</button>
+      <button class="tab-btn" data-target="education">Education</button>
+      <button class="tab-btn" data-target="skills">Skills</button>
+      <button class="tab-btn" data-target="projects">Projects</button>
+      <button class="tab-btn" data-target="contact">Contact</button>
+    </nav>
+
+    <!-- ปุ่ม Print / PDF -->
+    <button id="printBtn" class="btn-print" title="พิมพ์หรือบันทึกเป็นไฟล์ PDF">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      Print / PDF
+    </button>
+  </header>
+
+  <!-- พื้นที่กระดาษเรซูเม่หลัก -->
+  <main class="cv-container">
+    
+    <!-- คอลัมน์ซ้าย: ข้อมูลส่วนตัวและช่องทางติดต่อ -->
+    <aside class="sidebar">
+      <div class="profile-section">
+     <div class="avatar-wrapper">
+          <img src="ทิวลิป.jpg" alt="Profile Photo" class="avatar">
+        </div>
+        <h1 class="name" style="text-align: center;">จิราพร รุ่งโรจน์</h1>
+        <p class="role">System Analyst & UX/UI Designer</p>
+        <p class="summary-brief">
+          มุ่งเน้นการวิเคราะห์ระบบ ออกแบบฐานข้อมูล และพัฒนาประสบการณ์ผู้ใช้ที่ตอบโจทย์การใช้งานจริงอย่างเป็นระบบ
+        </p>
+      </div>
+
+      <hr class="divider">
+
+      <!-- Feature: คลิกคัดลอกข้อมูลติดต่อ -->
+      <div class="contact-section">
+        <h2 class="sidebar-heading">ข้อมูลติดต่อ <span class="hint-text">(คลิกเพื่อคัดลอก)</span></h2>
+        <ul class="contact-list">
+          <li class="copy-item" data-copy="your.email@example.com">
+            <span class="icon">✉</span>
+            <span class="text">jiporn711@gmail.com</span>
+          </li>
+          <li class="copy-item" data-copy="081-234-5678">
+            <span class="icon">☎</span>
+            <span class="text">016-234-5678</span>
+          </li>
+          <li class="copy-item" data-copy="github.com/yourusername">
+            <span class="icon">⌘</span>
+            <span class="text">github.com/yourusername</span>
+          </li>
+          <li class="no-copy">
+            <span class="icon">⌖</span>
+            <span class="text">ปทุมธานี, ประเทศไทย</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- คอลัมน์ขวา -->
+    <section class="main-content">
+      
+      <!-- ส่วนที่ 1: Education -->
+      <div class="content-block cv-section" data-section="education">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-item">
+          <div class="edu-header">
+            <h3>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</h3>
+            <span class="year">2024 – ปัจจุบัน</span>
+          </div>
+          <p class="degree">คณะวิทยาศาสตร์และเทคโนโลยี สาขาวิชาวิทยาการคอมพิวเตอร์ (วิทยาศาสตรบัณฑิต)</p>
+          <p class="edu-desc">
+            ศึกษาเชิงลึกด้านการวิเคราะห์และออกแบบระบบ (SA&D), การจัดการฐานข้อมูล, วิศวกรรมซอฟต์แวร์ และการพัฒนาเว็บแอปพลิเคชัน
+          </p>
+        </div>
+      </div>
+
+      <!-- ส่วนที่ 2: Skills แบบ Skill Bar (50% - 80%) -->
+      <div class="content-block cv-section" data-section="skills">
+        <h2 class="section-title">Core Skills & Competencies</h2>
+
+        <div class="skill-bars-container">
+          
+          <!-- Skill 1 -->
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <div class="skill-title-group">
+                <span class="skill-name">1.วิเคราะห์และออกแบบระบบ</span>
+                <span class="skill-sub">System Analysis & Design, Flowchart, Use Case</span>
+              </div>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill 2 -->
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <div class="skill-title-group">
+                <span class="skill-name">2.วิเคราะห์และออกแบบ UX/UI</span>
+                <span class="skill-sub">User Flow, Wireframing, Prototyping, Responsive Design</span>
+              </div>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill 3 -->
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <div class="skill-title-group">
+                <span class="skill-name">3.วิเคราะห์และออกแบบ Database</span>
+                <span class="skill-sub">ER Diagram, Normalization, Relational Database, SQL</span>
+              </div>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 70%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill 4 -->
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <div class="skill-title-group">
+                <span class="skill-name">4.ภาษาที่เขียนได้ (HTML, CSS, Python)</span>
+                <span class="skill-sub">Front-end Structure & Styling, Python Scripting</span>
+              </div>
+              <span class="skill-percent">65%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 65%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill 5 -->
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <div class="skill-title-group">
+                <span class="skill-name">5.การสื่อสารและทำงานเป็นทีม</span>
+                <span class="skill-sub">Cross-functional Collaboration, Requirement Gathering</span>
+              </div>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 80%;"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ส่วนที่ 3: Projects -->
+      <div class="content-block cv-section" data-section="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          
+          <!-- การ์ดโปรเจกต์ที่ 1 -->
+          <article class="project-card">
+            <h3>ระบบแจ้งเตือนภัยพิบัติและติดตามผู้ประสบภัย (IoT SOS)</h3>
+            <p class="project-tech">System Design • Database • Python • Teamwork</p>
+            <p class="project-desc">
+              วิเคราะห์ความต้องการของระบบ ออกแบบโครงสร้างฐานข้อมูลสำหรับจัดเก็บพิกัดและสถานะฉุกเฉิน พร้อมเขียนสคริปต์ประมวลผลด้วย Python ร่วมกับทีมพัฒนา
+            </p>
+          </article>
+
+          <!-- การ์ดโปรเจกต์ที่ 2 -->
+          <article class="project-card">
+            <h3>วิเคราะห์และออกแบบระบบจัดการร้านค้าและบริการไอที</h3>
+            <p class="project-tech">UX/UI Design • HTML • CSS • Requirement Analysis</p>
+            <p class="project-desc">
+              รวบรวมความต้องการผู้ใช้ ออกแบบ User Flow และหน้าจอ UI ทั้งฝั่งหน้าร้านและหลังบ้านในสไตล์ Minimalist พร้อมพัฒนาโครงสร้างหน้าเว็บด้วย HTML และ CSS
+            </p>
+          </article>
+
+          <!-- การ์ดโปรเจกต์ที่ 3-->
+          <article class="project-card">
+            <h3>ระบบบริหารจัดการร้านค้าวัสดุก่อสร้างและอุปกรณ์ไฟฟ้า พร้อมระบบแจ้งเตือนผ่าน LINE</h3>
+            <p class="project-tech">System Analysis • System Design • Database Design • LINE Notification</p>
+            <p class="project-desc">
+             ศึกษาและวิเคราะห์กระบวนการดำเนินงานของร้านค้า รวบรวมความต้องการและออกแบบระบบบริหารจัดการข้อมูลสินค้าและการขาย พร้อมวางแนวทางการแจ้งเตือนผ่าน LINE เพื่อช่วยเพิ่มความสะดวกในการติดตามข้อมูลและจัดการงานภายในร้านค้า
+            </p>
+          </article>
+
+          <!-- การ์ดโปรเจกต์ที่ 4 -->
+          <article class="project-card">
+            <h3>ระบบแสดงคิวและติดตามการเข้ารับบริการของโรงพยาบาล (Good Health and Well-being)</h3>
+            <p class="project-tech">UX/UI Design • User-Centered Design • Requirement Analysis</p>
+            <p class="project-desc">
+              วิเคราะห์ความต้องการและพฤติกรรมของกลุ่มผู้ใช้งานในโรงพยาบาล ออกแบบ UX/UI สำหรับระบบตรวจสอบและติดตามคิวรับบริการ โดยคำนึงถึงความสะดวกในการใช้งาน ความชัดเจนของข้อมูล และความเหมาะสมกับผู้ใช้งานหลากหลายช่วงวัย
+            </p>
+          </article>
+
+          <!-- การ์ดโปรเจกต์ที่ 5 -->
+          <article class="project-card">
+            <h3>โครงการปฐมพยาบาล CPR เบื้องต้น</h3>
+            <p class="project-tech">Teamwork • Planning • Research • Time Management</p>
+            <p class="project-desc">
+              ศึกษาค้นคว้าข้อมูลเกี่ยวกับการปฐมพยาบาลและการช่วยฟื้นคืนชีพขั้นพื้นฐาน โดยอ้างอิงหลักการและแนวทางทางการแพทย์ที่เป็นมาตรฐาน พร้อมวางแผนการดำเนินงาน แบ่งหน้าที่ และบริหารจัดการเวลาในการทำงานร่วมกับทีม
+            </p>
+          </article>
+
+          <!-- การ์ดโปรเจกต์ที่ 6 -->
+          <article class="project-card">
+            <h3>โครงการสร้างถังดักไขมันจากถังน้ำพลาสติก</h3>
+            <p class="project-tech">Teamwork • Planning • Research • Problem Solving</p>
+            <p class="project-desc">
+              ศึกษาหลักการและกระบวนการดักจับไขมันและสิ่งสกปรกในน้ำเสีย เพื่อนำมาประยุกต์ใช้ในการออกแบบและสร้างถังดักไขมันจากวัสดุที่หาได้ง่าย พร้อมวางแผนการดำเนินงาน แบ่งหน้าที่ และบริหารจัดการเวลาในการทำงานร่วมกับทีม
+          </article>
+
+
+        </div>
+        </div>
+      </div>
+
+
+      <!-- ส่วนที่ 4: Contact Form -->
+      <div class="content-block cv-section" data-section="contact">
+        <h2 class="section-title">Contact Form</h2>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contactName">ชื่อ-นามสกุล <span class="required-mark">*</span></label>
+            <input type="text" id="contactName" name="contactName" placeholder="กรุณากรอกชื่อ-นามสกุล">
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">อีเมล <span class="required-mark">*</span></label>
+            <input type="email" id="contactEmail" name="contactEmail" placeholder="กรุณากรอกอีเมลของคุณเพิ่มติดต่อกลับ">
+          </div>
+
+          <div class="form-group">
+            <label for="contactSubject">หัวข้อที่ติดต่อ <span class="required-mark">*</span></label>
+            <input type="text" id="contactSubject" name="contactSubject" placeholder="ระบุหัวข้อที่ต้องการติดต่อ">
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">ข้อความ <span class="required-mark">*</span></label>
+            <textarea id="contactMessage" name="contactMessage" rows="4"  placeholder="พิมพ์ข้อความของคุณที่นี่..." ></textarea>
+            <div class="char-counter" id="charCounter">0 / 300 ตัวอักษร</div>
+          </div>
+
+          <button type="submit" class="btn-submit">ส่งข้อความ</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">คัดลอกข้อมูลเรียบร้อยแล้ว</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
